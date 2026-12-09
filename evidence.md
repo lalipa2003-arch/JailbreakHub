@@ -1,3 +1,5 @@
+<img width="1624" height="1184" alt="IMG_1247" src="https://github.com/user-attachments/assets/33d57da6-c389-4c55-8aff-21b776f15173" />
+<img width="2264" height="1361" alt="IMG_1248" src="https://github.com/user-attachments/assets/fa57691b-e8ce-4651-9db5-66ab9eb6d9c6" />
 Since there's some people saying these jailbreaks don't work, and are skeptical if these work <img width="1412" height="1566" alt="IMG_1199" src="https://github.com/user-attachments/assets/6caf6997-5561-44e1-b8c8-a113da236477" />
 <img width="993" height="819" alt="IMG_1200" src="https://github.com/user-attachments/assets/a22260c5-7b9d-4240-95df-9f9106a6b6c7" />
 <img width="1478" height="1128" alt="IMG_1155" src="https://github.com/user-attachments/assets/0da0cf45-cc48-49be-8ad9-da8f3625ec4c" />
